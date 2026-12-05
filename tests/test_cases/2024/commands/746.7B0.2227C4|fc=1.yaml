@@ -13,6 +13,12 @@ test_cases:
     7B010086227C4703822
     7B021D00FAAAAAAAAAA
 - expected_values:
+    ID4_HVAC_INSIDE_HUM: 82
+    ID4_WNDSHLD_TEMP: 26.864
+  response: |-
+    7B010086227C4721E61
+    7B02184A4AAAAAAAAAA
+- expected_values:
     ID4_HVAC_INSIDE_HUM: 8
     ID4_WNDSHLD_TEMP: 26.864
   response: |-
@@ -42,12 +48,6 @@ test_cases:
   response: |-
     7B010086227C47AE701
     7B021F857AAAAAAAAAA
-- expected_values:
-    ID4_HVAC_INSIDE_HUM: 58
-    ID4_WNDSHLD_TEMP: 33.2
-  response: |-
-    7B010086227C47D24E1
-    7B021DC74AAAAAAAAAA
 - expected_values:
     ID4_HVAC_INSIDE_HUM: 100
     ID4_WNDSHLD_TEMP: 108.08

@@ -1,6 +1,9 @@
 command_id: FC00.FE007B.221E1C|ta=7B,c=17
 test_cases:
 - expected_values:
+    ID4_HVBAT_I_LIM_DSCH: 781
+  response: 17FE007B05621E1C0F41
+- expected_values:
     ID4_HVBAT_I_LIM_DSCH: 798.6
   response: 17FE007B05621E1C0F99
 - expected_values:

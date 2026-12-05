@@ -4,10 +4,10 @@ test_cases:
     ID4_RANGE_EST_CAN: 201
   response: "77A 10 0D 62 2A B5 00 C9 00 \n77A 21 00 00 C9 00 00 00 00 "
 - expected_values:
-    ID4_RANGE_EST_CAN: 86
+    ID4_RANGE_EST_CAN: 85
   response: |-
-    77A100D622AB5005600
-    77A2100005600000000
+    77A100D622AB5005500
+    77A2100005500000000
 - expected_values:
     ID4_RANGE_EST_CAN: 95
   response: |-

@@ -22,10 +22,10 @@ test_cases:
     77A100A622AB6003F00
     77A213F00000FAAAAAA
 - expected_values:
-    ID4_RANGE: 111
+    ID4_RANGE: 85
   response: |-
-    77A100A622AB6006F00
-    77A216F000000AAAAAA
+    77A100A622AB6005500
+    77A2155000000AAAAAA
 - expected_values:
     ID4_RANGE: 212
   response: |-

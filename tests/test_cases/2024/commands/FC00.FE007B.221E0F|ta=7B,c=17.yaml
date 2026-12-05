@@ -1,6 +1,10 @@
 command_id: FC00.FE007B.221E0F|ta=7B,c=17
 test_cases:
 - expected_values:
+    ID4_HVBAT_T_MIN: 6.75
+    ID4_HVBAT_T_MIN_ID: 8
+  response: 17FE007B07621E0F01B00008
+- expected_values:
     ID4_HVBAT_T_MIN: 20.5
     ID4_HVBAT_T_MIN_ID: 4
   response: 17FE007B07621E0F05200004
