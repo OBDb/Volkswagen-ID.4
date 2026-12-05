@@ -1,8 +1,8 @@
 command_id: FC00.FE007B.221E1B|ta=7B,c=17
 test_cases:
 - expected_values:
-    ID4_HVBAT_I_LIM_CHG: 280.8
-  response: 17FE007B05621E1B057C
+    ID4_HVBAT_I_LIM_CHG: 229.8
+  response: 17FE007B05621E1B047D
 - expected_values:
     ID4_HVBAT_I_LIM_CHG: 307
   response: 17FE007B05621E1B05FF

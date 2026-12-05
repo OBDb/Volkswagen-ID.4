@@ -20,6 +20,13 @@ test_cases:
     77A1008622A5391021B
     77A2102BFAAAAAAAAAA
 - expected_values:
+    ID4_DCDC_I: 24
+    ID4_DCDC_I_RSV: 244
+    ID4_DCDC_V_LOW: 15.1
+  response: |-
+    77A1008622A53970217
+    77A2102F3AAAAAAAAAA
+- expected_values:
     ID4_DCDC_I: 0
     ID4_DCDC_I_RSV: 0
     ID4_DCDC_V_LOW: 11.9

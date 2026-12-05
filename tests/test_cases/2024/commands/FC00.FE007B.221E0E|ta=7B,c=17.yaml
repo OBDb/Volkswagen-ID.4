@@ -1,6 +1,10 @@
 command_id: FC00.FE007B.221E0E|ta=7B,c=17
 test_cases:
 - expected_values:
+    ID4_HVBAT_T_MAX: 7.375
+    ID4_HVBAT_T_MAX_ID: 17
+  response: 17FE007B07621E0E01D80011
+- expected_values:
     ID4_HVBAT_T_MAX: 21.375
     ID4_HVBAT_T_MAX_ID: 1
   response: 17FE007B07621E0E05580001
