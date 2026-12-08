@@ -1,0 +1,8 @@
+command_id: 746.7B0.2227C4|fc=1
+test_cases:
+- expected_values:
+    ID4_HVAC_INSIDE_HUM: 58
+    ID4_WNDSHLD_TEMP: 22.832
+  response: |-
+    7B010086227C46BA021
+    7B021A074AAAAAAAAAA
