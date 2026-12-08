@@ -1,0 +1,8 @@
+command_id: 746.7B0.220800|fc=1
+test_cases:
+- expected_values:
+    ID4_AC_COMPRESSOR_PWR_ACT: 0
+  response: |-
+    7B0100E620800500000
+    7B02100000000005B00
+    7B02243AAAAAAAAAAAA

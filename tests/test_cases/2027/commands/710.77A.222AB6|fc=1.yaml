@@ -1,0 +1,7 @@
+command_id: 710.77A.222AB6|fc=1
+test_cases:
+- expected_values:
+    ID4_RANGE: 236
+  response: |-
+    77A100A622AB600EC00
+    77A21EC000000AAAAAA

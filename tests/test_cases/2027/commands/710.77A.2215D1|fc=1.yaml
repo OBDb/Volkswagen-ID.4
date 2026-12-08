@@ -1,0 +1,5 @@
+command_id: 710.77A.2215D1|fc=1
+test_cases:
+- expected_values:
+    ID4_HV_EM_NV_PWR_LIMITATION: 9700
+  response: 77A076215D1032101C2
