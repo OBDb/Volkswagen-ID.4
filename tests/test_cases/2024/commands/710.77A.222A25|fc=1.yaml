@@ -12,3 +12,6 @@ test_cases:
 - expected_values:
     ID4_BAT_INTERNAL_RES_RAW: 8.8
   response: 77A04622A252C
+- expected_values:
+    ID4_BAT_INTERNAL_RES_RAW: 14.6
+  response: 77A04622A2549
