@@ -601,7 +601,7 @@
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E3B"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2026 },
   "signals": [
-    {"id": "ID4_DC_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 1023.5, "div": 4, "nullmax": 1023.5, "unit": "volts" }, "name": "DC battery voltage", "suggestedMetric": "starterBatteryVoltage"}
+    {"id": "ID4_DC_BATTERY_V", "path": "Battery", "fmt": { "len": 16, "max": 1023.5, "div": 4, "nullmax": 1023.5, "unit": "volts" }, "name": "DC battery voltage"}
   ]},
 { "hdr": "FC00", "rax": "FE007B", "pri": "17", "tst": "7B", "cmd": {"22": "1E3C"}, "freq": 1, "dbgfilter": { "to": 2020, "from": 2026 },
   "signals": [
