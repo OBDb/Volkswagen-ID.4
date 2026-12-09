@@ -1,0 +1,11 @@
+command_id: 746.7B0.222611|fc=1
+test_cases:
+- expected_values:
+    ID4_CLIMATE_LEG_DEFL_T: 32.66667
+  response: 7B00462261162
+- expected_values:
+    ID4_CLIMATE_LEG_DEFL_T: 34.66667
+  response: 7B00462261168
+- expected_values:
+    ID4_CLIMATE_LEG_DEFL_T: 60.66667
+  response: 7B004622611B6
