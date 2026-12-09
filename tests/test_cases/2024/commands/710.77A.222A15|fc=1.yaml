@@ -8,4 +8,4 @@ test_cases:
   response: 77A07622A150001000C
 - expected_values:
     ID4_ENERGY_BALANCE_LAST: 0.03
-  response: 77A07622A150003000A
+  response: 77A07622A1500030005
