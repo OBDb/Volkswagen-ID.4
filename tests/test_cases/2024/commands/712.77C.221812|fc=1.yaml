@@ -1,0 +1,11 @@
+command_id: 712.77C.221812|fc=1
+test_cases:
+- expected_values:
+    ID4_STEER_WHEEL_ANGLE: 17
+  response: 77C0562181217F8
+- expected_values:
+    ID4_STEER_WHEEL_ANGLE: 21.375
+  response: 77C05621812181B
+- expected_values:
+    ID4_STEER_WHEEL_ANGLE: 41.875
+  response: 77C0562181218BF
