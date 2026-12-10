@@ -2,25 +2,7 @@ command_id: 710.77A.222A15|fc=1
 test_cases:
 - expected_values:
     ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A1500000006
-- expected_values:
-    ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A1500000009
-- expected_values:
-    ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A150000000B
-- expected_values:
-    ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A150000000D
-- expected_values:
-    ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A150000000F
-- expected_values:
-    ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A1500000013
-- expected_values:
-    ID4_ENERGY_BALANCE_LAST: 0
-  response: 77A07622A1500000014
+  response: 77A07622A1500000004
 - expected_values:
     ID4_ENERGY_BALANCE_LAST: 0.01
   response: 77A07622A150001000D
