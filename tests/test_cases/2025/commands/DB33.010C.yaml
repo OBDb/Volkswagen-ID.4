@@ -10,3 +10,8 @@ test_cases:
   response: |-
     18DAF10504410C1DFC
     18DAF10304410C0788
+- expected_values:
+    RPM: 1172
+  response: |-
+    18DAF10504410C4940
+    18DAF10304410C1250

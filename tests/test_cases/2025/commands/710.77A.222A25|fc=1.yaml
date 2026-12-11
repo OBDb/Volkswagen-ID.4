@@ -1,0 +1,8 @@
+command_id: 710.77A.222A25|fc=1
+test_cases:
+- expected_values:
+    ID4_BAT_INTERNAL_RES_RAW: 0
+  response: '77A 04 62 2A 25 00 '
+- expected_values:
+    ID4_BAT_INTERNAL_RES_RAW: 1
+  response: '77A 04 62 2A 25 05 '

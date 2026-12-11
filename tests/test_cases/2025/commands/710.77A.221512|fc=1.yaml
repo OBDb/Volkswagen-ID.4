@@ -1,0 +1,12 @@
+command_id: 710.77A.221512|fc=1
+test_cases:
+- expected_values:
+    ID4_HIGH_V_EM_HVBAT: 2560.1
+    ID4_HVBAT_ENERGY: 35.05
+    ID4_NV_ENERGY: 0.25
+  response: "77A 10 09 62 15 12 05 7A 05 \n77A 21 C8 02 45 AA AA AA AA "
+- expected_values:
+    ID4_HIGH_V_EM_HVBAT: 2560.1
+    ID4_HVBAT_ENERGY: 35.175
+    ID4_NV_ENERGY: 0.25
+  response: "77A 10 09 62 15 12 05 7F 05 \n77A 21 C8 02 47 AA AA AA AA "

@@ -1,0 +1,5 @@
+command_id: 712.77C.221812|fc=1
+test_cases:
+- expected_values:
+    ID4_STEER_WHEEL_ANGLE: 42.125
+  response: '77C 05 62 18 12 18 C1 '
