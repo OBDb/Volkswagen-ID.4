@@ -1,0 +1,5 @@
+command_id: 712.77C.221805|fc=1
+test_cases:
+- expected_values:
+    ID4_STEER_WHL_TQ_SENS_1: 0.98295
+  response: '77C 05 62 18 05 00 D2 '

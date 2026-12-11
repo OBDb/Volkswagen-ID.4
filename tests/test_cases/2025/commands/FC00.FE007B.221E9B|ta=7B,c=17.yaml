@@ -1,6 +1,12 @@
 command_id: FC00.FE007B.221E9B|ta=7B,c=17
 test_cases:
 - expected_values:
+    ID4_HVBAT_CELL_V_092: 3.625
+  response: '17 FE 00 7B 05 62 1E 9B 0A 41 '
+- expected_values:
+    ID4_HVBAT_CELL_V_092: 3.65
+  response: '17 FE 00 7B 05 62 1E 9B 0A 5A '
+- expected_values:
     ID4_HVBAT_CELL_V_092: 3.615
   response: 17FE007B05621E9B0A37
 - expected_values:
