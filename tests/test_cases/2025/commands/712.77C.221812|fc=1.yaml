@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ID4_STEER_WHEEL_ANGLE: 42.125
   response: '77C 05 62 18 12 18 C1 '
+- expected_values:
+    ID4_STEER_WHEEL_ANGLE: 123.875
+  response: 77C056218121B4F
