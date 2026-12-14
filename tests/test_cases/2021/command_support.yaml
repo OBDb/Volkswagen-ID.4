@@ -414,6 +414,9 @@ unsupported_commands_by_ecu:
   - 746.2227C4
   - 746.7B0.2227C3|fc=1,f=2025-;-2022:ID4_HVAC_OUTSIDE_HUM
   "7E0":
+  - 7E0.0104:LOAD_PCT
+  - 7E0.0105:ECT
+  - 7E0.010C:RPM
   - 7E0.221044
   - 7E0.2210E0
   - 7E0.221160
