@@ -376,7 +376,7 @@
   "signals": [
     {"id": "ID4_FLI_FC00", "path": "Fuel", "fmt": { "len": 16, "max": 327.67, "min": -327.68, "mul": 100, "div": 10000, "sign": true, "unit": "liters" }, "name": "Fuel level"}
   ]},
-{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "dbg": true, "cmd": {"22": "14F9"}, "freq": 1,
+{ "hdr": "FC00", "rax": "FE0076", "pri": "17", "fcm1": true, "cmd": {"22": "14F9"}, "freq": 1, "dbgfilter": { "to": 2022, "from": 2024 },
   "signals": [
     {"id": "ID4_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR_V2", "path": "Engine", "fmt": { "len": 16, "max": 2, "mul": 2, "div": 65535, "unit": "scalar" }, "name": "Main catalytic converter oxygen storage capacity age correction factor"}
   ]},
