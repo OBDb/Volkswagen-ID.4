@@ -35,7 +35,7 @@ test_cases:
     ID4_RANGE: 240
   response: |-
     77A100A622AB600F000
-    77A21F0000001AAAAAA
+    77A21F0000000AAAAAA
 - expected_values:
     ID4_RANGE: 255
   response: |-
