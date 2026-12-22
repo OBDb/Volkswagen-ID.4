@@ -3,3 +3,6 @@ test_cases:
 - expected_values:
     ID4_CLIMATE_LEG_DEFL_T: 30.66667
   response: 7B0046226115C
+- expected_values:
+    ID4_CLIMATE_LEG_DEFL_T: 31.33333
+  response: 7B0046226115E
