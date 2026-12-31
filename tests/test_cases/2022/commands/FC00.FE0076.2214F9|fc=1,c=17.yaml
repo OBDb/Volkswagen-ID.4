@@ -1,0 +1,5 @@
+command_id: FC00.FE0076.2214F9|fc=1,c=17
+test_cases:
+- expected_values:
+    ID4_MAIN_CAT_OSC_AGE_CORRECTION_FACTOR_V2: 0
+  response: 17FE0076056214F90000
